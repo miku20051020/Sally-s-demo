@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sally's Portfolio</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <!-- Supabase CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  </head>
+  <body>
+    <header class="page-header">
+      <div class="container narrow">
+        <a class="site-brand" href="#profile">Sally</a>
+        <nav class="site-nav">
+          <a href="#profile">Profile</a>
+          <a href="#works">Works</a>
+          <a href="#skills">Notes</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="cover" id="profile">
+        <div class="container narrow">
+          <p class="intro-label">Product Designer &middot; PolyU Undergrad</p>
+          <h1 class="intro-title">Hi, I'm Sally.</h1>
+          <p class="intro-text">
+            I observe quiet, everyday rituals and translate them into gentle
+            products and services. My work blends industrial design tactility
+            with narrative-driven UX storytelling.
+          </p>
+
+          <figure class="profile-card">
+            <div class="profile-photo" role="presentation"></div>
+            <figcaption>
+              Always studying how people move, gather, and share moments.
+            </figcaption>
+          </figure>
+
+          <div class="margin-notes">
+            <p class="note note-left">
+              Tel: +852 5613 2796<br />Email: morandmor@163.com
+            </p>
+            <p class="note note-right">
+              Based in Hong Kong<br />Available for internships from July 2025
+            </p>
+          </div>
+        </div>
+        <!-- Decorative floating accents layered behind the hero card -->
+        <div class="floating-icons" aria-hidden="true">
+          <span class="floating-icon floating-icon--red">✦</span>
+          <span class="floating-icon floating-icon--blue">✶</span>
+          <span class="floating-icon floating-icon--ring"></span>
+        </div>
+      </section>
+
+      <section class="about" id="works">
+        <div class="container narrow">
+          <h2 class="section-heading">Recent Projects</h2>
+          <p class="section-subheading">
+            A few small stories about making household rituals kinder.
+          </p>
+
+          <div class="project-list">
+            <article class="project-card">
+              <h3 class="project-title">
+                Lee Yuen Housewares &mdash; Festive Kitchen Series
+              </h3>
+              <p class="project-meta">
+                Product Design Intern &middot; Jul&ndash;Sep 2025
+              </p>
+              <p class="project-body">
+                Designed playful yet durable holiday bakeware: nine cookie
+                cutters, a melon scoop, and a bread warmer pattern. Guided every
+                stage from hand sketch to Rhino modeling and production-ready
+                detailing.
+              </p>
+              <p class="project-note">
+                Collaborated closely with engineers, prototyped fast, and
+                refined forms with KeyShot renderings.
+              </p>
+            </article>
+
+            <article class="project-card">
+              <h3 class="project-title">Material Research Playbook</h3>
+              <p class="project-meta">Independent Study</p>
+              <p class="project-body">
+                Investigated dishwasher-safe, microwave-friendly blends to
+                support responsible manufacturing. Compiled a tactile library
+                and life-cycle snapshots for the product team.
+              </p>
+              <p class="project-note">
+                Outcome: a concise guide for sourcing teams with quick decision
+                trees.
+              </p>
+            </article>
+
+            <article class="project-card">
+              <h3 class="project-title">Storyboarding Daily Interfaces</h3>
+              <p class="project-meta">Personal Exploration</p>
+              <p class="project-body">
+                Animated frame-by-frame sequences to test how light, gesture,
+                and voice cues invite users into a product journey. Balanced
+                physical prototypes with Figma flows.
+              </p>
+              <p class="project-note">
+                An ongoing sketchbook that keeps my visual language honest and
+                warm.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="notes" id="skills">
+        <div class="container narrow">
+          <h2 class="section-heading">Studio Notes</h2>
+          <div class="notes-grid">
+            <div class="note-card">
+              <h3 class="note-title">Languages</h3>
+              <ul>
+                <li>Native Mandarin</li>
+                <li>Advanced English (IELTS 7)</li>
+                <li>Conversational Cantonese</li>
+              </ul>
+            </div>
+            <div class="note-card">
+              <h3 class="note-title">3D &amp; Parametric</h3>
+              <ul>
+                <li>Rhino, SolidWorks, Fusion, Tinkercad, Shapr3D</li>
+                <li>Grasshopper experiments for quick variations</li>
+              </ul>
+            </div>
+            <div class="note-card">
+              <h3 class="note-title">Rendering &amp; Visuals</h3>
+              <ul>
+                <li>KeyShot, Blender, Figma</li>
+                <li>Adobe Photoshop &amp; Illustrator</li>
+                <li>Frame-by-frame animation &amp; video editing</li>
+              </ul>
+            </div>
+            <div class="note-card">
+              <h3 class="note-title">Other Tools</h3>
+              <ul>
+                <li>Python, Arduino IDE</li>
+                <li>Microsoft Office for concise documentation</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div class="container narrow">
+          <h2 class="section-heading">Say Hello</h2>
+          <p class="contact-text">
+            I enjoy slow conversations about craft, learning, and the small
+            gestures that make a product feel alive. Write me a note and I'll
+            brew some tea.
+          </p>
+          <div class="contact-actions">
+            <a class="contact-link" href="mailto:morandmor@163.com"
+              >morandmor@163.com</a
+            >
+            <a class="contact-link" href="tel:+85256132796">+852 5613 2796</a>
+          </div>
+          
+          <div class="message-form-container">
+            <h3 class="form-heading">Send me a message</h3>
+            <form id="messageForm" class="message-form">
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required>
+              </div>
+              
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+              </div>
+              
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+              </div>
+              
+              <button type="submit" class="submit-button">Send Message</button>
+              
+              <div id="formMessage" class="form-message" style="display: none;"></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="page-footer">
+      <div class="container narrow">
+        <p>
+          &copy; <span id="year"></span> Sally. Crafted with curiosity and
+          kindness.
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
